@@ -7,3 +7,33 @@
   </head>
   <body></body>
 </html>
+<!doctype html>
+<html>
+  <head>
+    <title>Contrast Checker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Color Contrast Checker</h1>
+
+    <div class="controls">
+      <label>
+        Foreground:
+        <input type="color" id="foreground" value="#000000" />
+      </label>
+
+      <label>
+        Background:
+        <input type="color" id="background" value="#ffffff" />
+      </label>
+
+      <button id="checkBtn">Check Contrast</button>
+    </div>
+
+    <div id="result"></div>
+
+    <div id="preview">Sample Text Preview</div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

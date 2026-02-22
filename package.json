@@ -2,11 +2,18 @@
   "name": "color-contrast",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "wcag-contrast": "^3.0.0"
+  },
+  "devDependencies": {
+    "vite": "^7.3.1"
+  }
 }
